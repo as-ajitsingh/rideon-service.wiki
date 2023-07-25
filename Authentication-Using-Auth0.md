@@ -1,0 +1,10 @@
+RideOn-services leverages Auth0, a robust authentication platform, to ensure secure and seamless user login. With the option to authenticate via their Google accounts, users can effortlessly access the platform while maintaining their data's integrity and privacy.
+
+Upon successful authentication, users are automatically assigned the default "employee" role, granting them the necessary permissions to interact with the application's features and functionalities. This ensures a smooth onboarding experience for new users without the need for additional setup steps.
+
+When users interact with the backend API for the first time, RideOn-services creates their records in the backend database, employing the pre-defined "employee" role. This automatic record creation streamlines the registration process, eliminating any manual data entry and reducing administrative overhead.
+
+By integrating Auth0 for authentication purposes and providing a seamless login experience through Google accounts, RideOn-services simplifies user access and enhances the overall user experience. Its ability to dynamically create user records using the "employee" role ensures a smooth and efficient onboarding process, making it an ideal choice for managing user authentication in your application.
+
+
+_More details will be added._
