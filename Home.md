@@ -1,7 +1,5 @@
 Welcome to RideOn-services Wiki
 
-[](https://app.eraser.io/workspace/Yz95CMdzUBRlzS05Jo8D?elements=t5tt9cVvzIWzDoBnPBXw9Q)
-
 RideOn-services is a backend application written using NestJS and MongoDB. It serves as the backbone for the RideOn Webapp, a user-friendly platform that enables employees to submit cab requests to the admin effortlessly. By providing essential details such as pickup time, pickup location, drop location, and project code, employees can conveniently request transportation services.
 
 Key Features:
